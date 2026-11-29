@@ -1,7 +1,22 @@
 {
     "projects": [
-        {
+         {
             "id": 1,
+            "name": "Consenus",
+            "description": "For Junction 2026, I co-developed a Chrome extension that flags factual discrepancies, citation gaps, outdated claims, and biased framing across multilingual Wikipedia editions using Node.js/Typescript + MariaDB backend. I owned the DevOps side, building the deployment pipeline, hosting the live application on Microsoft Azure and deploying the database on MariaDB Cloud. As the result, the project got 9/10 score for usefulness.",
+            "techStack": [
+                { "name": "Node.js", "color": "#68d391" },
+                { "name": "TypeScript", "color": "#7db7ff" },
+                { "name": "MariaDB", "color": "#D1876C" },
+                { "name": "GitHub Actions", "color": "#6232B9" },
+                { "name": "MariaDB Cloud", "color": "#0C0C0D" },
+                { "name": "Microsoft Azure", "color": "#0078D4" }
+            ],
+            "GitHubLink": "https://github.com/remeseeli/Consensus"
+
+        },
+        {
+            "id": 2,
             "name": "Cloud container",
             "description": "Cloud Container is a collaborative document management system where authenticated users can create, edit, delete, and download documents as PDFs, as well as store them in the cloud to save valuable disk space. \n\nDocuments can be formatted using headings, ordered and unordered lists, and checklists provided by EditorJS. After registering, users can upload a profile picture to make their profile more identifiable. To collaborate, users can share documents directly with other registered users or generate a read-only link for non-authenticated users. The user-friendly clean UI is translated into three languages: English, Finnish, and Hungarian.",
             "techStack": [
@@ -18,7 +33,7 @@
         },
 
         {
-            "id": 2,
+            "id": 3,
             "name": "Population statistics of Finland",
             "description": "This project is a frontend web application that visualizes the population statistics of Finland. It fetches data from the official Statistics Finland (Tilastokeskus) API and displays it in a user-friendly manner. The application allows users to compare the population of different regions, view historical trends, and gain insights into demographic changes over time. The project is built using simple technologies since this is my first web application project.",
             "techStack": [
@@ -31,7 +46,7 @@
         },
 
         {
-            "id": 3,
+            "id": 4,
             "name": "Valio AI-mo",
             "description": "As part of the Junction 2025 project, I contributed to the development of a machine-learning-based solution for Valio (a Finnish dairy company). My main responsibilities were designing and implementing the ML algorithm for predictive analytics, as well as connecting the application to Google Cloud to support cloud-based processing and deployment. Through this project, I gain practical experience in machine learning, cloud integration, and developing solutions as part of a collaborative team.",
             "techStack": [
@@ -46,7 +61,7 @@
         },
 
         {
-            "id": 4,
+            "id": 5,
             "name": "Data Structures in C",
             "description": "This university final project demonstrates the implementation of fundamental data structures in C, focusing on binary search trees and doubly-linked lists. Building this project provided hands-on experience with manual memory management, algorithmic design, and efficient data manipulation.",
             "techStack": [
@@ -58,7 +73,7 @@
         },
 
         {
-            "id": 5,
+            "id": 6,
             "name": "Finno-Ugric Lutemon",
             "description": "This is my first project that I published on GitHub. My team and I made an Android application in Android Studio. The application is a game where the user can train and battle Lutemons. The project was a great learning experience in mobile app development and applying object-oriented programming principles.",
             "techStack": [
